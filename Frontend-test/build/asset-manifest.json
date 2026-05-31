@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.6b288f20.css",
+    "main.js": "/static/js/main.eab4e290.js",
+    "static/js/453.8c2f353d.chunk.js": "/static/js/453.8c2f353d.chunk.js",
+    "static/media/iia-logo.png": "/static/media/iia-logo.a323623e6b5e13fac597.png",
+    "index.html": "/index.html",
+    "main.6b288f20.css.map": "/static/css/main.6b288f20.css.map",
+    "main.eab4e290.js.map": "/static/js/main.eab4e290.js.map",
+    "453.8c2f353d.chunk.js.map": "/static/js/453.8c2f353d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6b288f20.css",
+    "static/js/main.eab4e290.js"
+  ]
+}
